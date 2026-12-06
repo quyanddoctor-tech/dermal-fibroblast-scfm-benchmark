@@ -1,0 +1,5 @@
+comparison,delta_f1,delta_f1_ci95,delta_ba,delta_ba_ci95
+MLP_balanced - MLP_unweighted,-0.0091,"[-0.0149, -0.0031]",0.0131,"[+0.0073, +0.0194]"
+MLP_balanced - PCA50_LR,0.0009,"[-0.0061, +0.0077]",-0.023,"[-0.0303, -0.0159]"
+CellTypist_mvTrue - CellTypist_mvFalse,-0.0905,"[-0.1021, -0.0786]",-0.1023,"[-0.1135, -0.0902]"
+CellTypist_mvTrue - PCA50_LR,-0.1146,"[-0.1261, -0.1037]",-0.1659,"[-0.1768, -0.1556]"

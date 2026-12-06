@@ -1,0 +1,98 @@
+{
+ "experiment": "scgpt_human_ft_gse195452",
+ "n_cells": 48932,
+ "n_classes": 10,
+ "pooled_oof_macro_f1": 0.7614,
+ "pooled_oof_ba": 0.8045,
+ "folds": [
+  {
+   "fold": "fold_0",
+   "n_train": 35512,
+   "n_val": 3769,
+   "n_test": 9651,
+   "train_donors": 103,
+   "best_epoch": 12,
+   "val_macro_f1": 0.7392,
+   "macro_f1": 0.7611,
+   "ba": 0.8096,
+   "time_s": 1562.2,
+   "peak_vram_mb": 2296.8
+  },
+  {
+   "fold": "fold_1",
+   "n_train": 35807,
+   "n_val": 3490,
+   "n_test": 9635,
+   "train_donors": 101,
+   "best_epoch": 6,
+   "val_macro_f1": 0.7633,
+   "macro_f1": 0.7543,
+   "ba": 0.7996,
+   "time_s": 948.4,
+   "peak_vram_mb": 2293.0
+  },
+  {
+   "fold": "fold_2",
+   "n_train": 35569,
+   "n_val": 3722,
+   "n_test": 9641,
+   "train_donors": 102,
+   "best_epoch": 8,
+   "val_macro_f1": 0.7834,
+   "macro_f1": 0.749,
+   "ba": 0.7874,
+   "time_s": 1153.0,
+   "peak_vram_mb": 2293.3
+  },
+  {
+   "fold": "fold_3",
+   "n_train": 34372,
+   "n_val": 4186,
+   "n_test": 10374,
+   "train_donors": 102,
+   "best_epoch": 12,
+   "val_macro_f1": 0.7476,
+   "macro_f1": 0.7636,
+   "ba": 0.804,
+   "time_s": 1528.3,
+   "peak_vram_mb": 2292.6
+  },
+  {
+   "fold": "fold_4",
+   "n_train": 35039,
+   "n_val": 4262,
+   "n_test": 9631,
+   "train_donors": 101,
+   "best_epoch": 15,
+   "val_macro_f1": 0.7387,
+   "macro_f1": 0.771,
+   "ba": 0.8166,
+   "time_s": 1556.8,
+   "peak_vram_mb": 2294.5
+  }
+ ],
+ "prep": {
+  "vocab_size": 60697,
+  "pad_id": 60694,
+  "cls_id": 60695,
+  "n_genes_direct_symbol": 36617,
+  "n_genes_via_ensembl": 0,
+  "n_unique_mapped_vocab_genes": 36617,
+  "n_bins": 51,
+  "max_seq_len": 1024,
+  "seq_len_median": 644,
+  "seq_len_p95": 1024,
+  "seq_len_max": 1024
+ },
+ "backbone_load": {
+  "loaded_backbone_tensors": 153,
+  "total_ckpt_tensors": 163,
+  "skipped_pretrain_head_tensors": 10
+ },
+ "max_len": 1024,
+ "batch": 32,
+ "epochs": 15,
+ "patience": 3,
+ "seed": 42,
+ "val_frac": 0.1
+}
